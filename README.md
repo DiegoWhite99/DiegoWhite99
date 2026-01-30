@@ -29,6 +29,7 @@
 
 ---
 
+<<<<<<< HEAD
 ## 🧭 `whoami`
 
 ```bash
@@ -116,6 +117,8 @@ diego@lab:~$ _
 <img src="https://github-profile-trophy.vercel.app/?username=DiegoWhite99&theme=discord&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="Trofeos"/>
 
 </div>
+=======
+>>>>>>> b1a85fc (se boora el worflows)
 
 <br/>
 
