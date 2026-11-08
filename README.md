@@ -1,141 +1,246 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Bitcount+Single&pause=1000&color=00F701&background=36363600&width=435&lines=Hola+Soy+Diego+Castelblanco;Tecnologo+en+Desarrollo+de+Software;Estudiante+de+Ingeniera+de+sistemas+)](https://git.io/typing-svg)
-
-# DIEGO FERNANDO CASTELBLANCO JIMENEZ 💻
-
-#  Sobre mi :raising_hand_man: 
-
-Soy Diego Castelblanco.
-Me interesa profundamente el mundo de la programación, los sistemas
-y entender cómo funciona la tecnología desde sus cimientos.
-
-Este espacio en GitHub funciona como una bitácora técnica:
-aquí encontrarás mis proyectos, pruebas, aprendizajes y errores,
-todos parte de mi proceso como estudiante de Ingeniería de Sistemas.
-
-El proyecto más importante en el que trabajo actualmente es
-SMED Technology, una iniciativa donde aplico lo que aprendo
-en escenarios reales, combinando desarrollo, sistemas e infraestructura.
-
-Este perfil no representa resultados finales,
-representa evolución constante.
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Bitcount+Single&pause=1000&color=13F0DC&background=18181800&repeat=false&width=435&lines=Mi+pasi%C3%B3n+e+intereses+)](https://git.io/typing-svg )
-
-Me apasiona la **programación** y los **sistemas**:
-entender cómo funcionan
-y por qué funcionan las cosas desde sus cimientos.
-
-Me quiero desempeñar en DevOps y todo lo relacionado con infraestructura:
-
-- :one: <ins>Despliegue de aplicaciones</ins>
-- :two: <ins>Configuración de microservicios</ins>
-- :three: <ins>Garantizar alta disponibilidad</ins>
-- :four: <ins>Control eficiente de recursos</ins>
-
-**Mi filosofía de aprendizaje 🧠 es simple:**
-
-Aprender y aplicar en la vida real.
-Los sistemas son enormes y complejos, y mi objetivo es explorarlos,
-experimentar y construir con criterio propio.
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Bitcount+Single&pause=1000&color=0BC80C&background=18181800&center=true&width=435&lines=Mis+Proyectos++%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB)](https://git.io/typing-svg)
-
-## 💻 SMED Technology ##
-
-     ▸ Plataforma tecnológica de SMED
-     ▸ Infraestructura + microservicios
-     ▸ Backend, despliegue de apps
-     ▸ Alta disponibilidad y control de recursos
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-     
-## 🌐 Aida Julieth Alturas ##
-
-     ▸ Sitio web de marca y e-commerce
-     ▸ Desarrollo web y funcionalidades
-     ▸ Integración con bases de datos
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-- Web-site 👁️  [AidaJuliethAlturas](https://ajuliettealturas.com/)
-
-## 📊 ASOCIACIONES DE PRODUCTORES AGROPECUARIOS DEPARTAMENTO DE BOYACÀ ##
-     ▸ Procesos ETL para análisis de datos
-     ▸ Pipelines, automatización y optimización
-     ▸ Manejo de bases de datos y transformación de información
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=for-the-badge&logo=googlecolab&logoColor=white)
-
-- Proyecto 💼  [APADB](https://colab.research.google.com/drive/1YmMVqwUCMd5Io9NIrRBbIvrLUIn_uLcv)
-
-## ⚡ Otros Proyectos ## 
-     ─────────────────────────────
-     ▸ Experimentos y prácticas académicas
-     ▸ Prototipos y pruebas de código
-     ▸ Aprendizaje continuo y exploración
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Bitcount+Single&pause=2000&color=199DD7&background=18181800&center=true&width=435&lines=+--+TOOLS+%2F+TECH+STACK+--)](https://git.io/typing-svg)
-
-## Lenguajes De Programacion 🧑‍💻 ##
-
-| **Lenguajes** | **Plataformas** | **Herramientas** |**Desarrollo_web** |
-| :---: | :---: | :---: |:---: |
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white) | ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white) |![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)|
-|![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)| ![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=for-the-badge&logo=googlecolab&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white) |![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)|
-| ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) | ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)|![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white)|
-
-</div>
-
-### 🛠️ SkillForge
-
-<div align="center">
-  <a href="https://github.com/DiegoWhite99">
-    <!-- GitHub Stats -->
-    <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DiegoWhite99&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-    
-  </a>
-  <br/>
-  <!-- Streak -->
-  <a href="https://github.com/DiegoWhite99">
-    <img height="180" src="https://streak-stats.demolab.com/?user=DiegoWhite99&theme=tokyonight&hide_border=true&background=0D1117&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF&currStreakNum=FFFFFF&sideNums=00BFFF&sideLabels=00BFFF&dates=00BFFF" alt="DiegoWhite99 Streak" />
-  </a>
-</div>
-
-## 📥 Contactame
-
+<!-- ════════════════════════ HEADER ════════════════════════ -->
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-diegowhite99-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://diegowhite99.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diegowhite99/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diegofer.cas.99@gmail.com)
+<img src="./assets/header.svg" alt="Diego Castelblanco — Ingeniero de Sistemas" width="100%"/>
+
+<br/><br/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=35C8FF&center=true&vCenter=true&width=640&height=40&lines=Desarrollo+web+y+backend;Servidores+%C2%B7+Despliegue+%C2%B7+DevOps;IA+aplicada+y+automatizaci%C3%B3n;Linux+%C2%B7+Docker+%C2%B7+Alta+disponibilidad" alt="Typing SVG"/>
+</a>
+
+<br/>
+
+<a href="https://diegowhite99.netlify.app/"><img src="https://img.shields.io/badge/PORTAFOLIO-0B1220?style=for-the-badge&logo=googlechrome&logoColor=35C8FF&labelColor=0B1220"/></a>
+<a href="https://www.linkedin.com/in/diegowhite99/"><img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=35C8FF&labelColor=0B1220"/></a>
+<a href="mailto:diegofer.cas.99@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1220?style=for-the-badge&logo=gmail&logoColor=35C8FF&labelColor=0B1220"/></a>
+<a href="https://github.com/DiegoWhite99"><img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=35C8FF&labelColor=0B1220"/></a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=DiegoWhite99&color=1D5CFF&style=flat-square&label=VISITAS"/>
+<img src="https://img.shields.io/github/followers/DiegoWhite99?style=flat-square&logo=github&color=1D5CFF&labelColor=0B1220&label=SEGUIDORES"/>
+<img src="https://img.shields.io/badge/BOGOT%C3%81-COLOMBIA-1D5CFF?style=flat-square&labelColor=0B1220"/>
+<img src="https://img.shields.io/badge/ESTADO-DISPONIBLE-00C853?style=flat-square&labelColor=0B1220"/>
 
 </div>
 
-
-**Bienvenido a mi terminal, soy Diego Castelblanco.**  
-Aquí documenté mis proyectos reales, experimentos y avances en **SMED Technology**, y mi trabajo con **Python, JavaScript, SQL, ETLs y desarrollo de infraestructura**.  
-Siéntete libre de explorar mis repositorios y seguir mi viaje en la construcción de sistemas confiables y escalables.
+<br/>
 
 ---
 
+## 🧭 `whoami`
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Bitcount+Single&duration=10000&pause=1000&color=34FB27&background=18181800&center=true&vCenter=false&width=435&lines=GRACIAS++......;POR+VISITAR+MI+GIT-HUB....;FORJAMOS+EL+FUTURO+.....)](https://git.io/typing-svg)
+```bash
+diego@lab:~$ cat perfil.conf
+
+[identidad]
+nombre      = Diego Fernando Castelblanco Jiménez
+rol         = Ingeniero de Sistemas · Tecnólogo en Desarrollo de Software
+ubicacion   = Bogotá, Colombia
+
+[enfoque]
+principal   = Desarrollo web · Administración de servidores
+secundario  = DevOps · IA aplicada · Datos
+
+[principios]
+metodo      = aprender → aplicar en la vida real → documentar
+estado      = ● online, desplegando cosas
+
+diego@lab:~$ _
+```
+
+> **Bitácora técnica.** Aquí viven mis proyectos, pruebas, errores y aprendizajes.
+> Este perfil no muestra resultados finales: muestra evolución constante.
+
+<br/>
+
+---
+
+## 🧰 `cat stack.md`
+
+<table>
+  <tr>
+    <td width="190"><b>🖥️ &nbsp;Lenguajes</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,js,php,bash,cpp,html,css&theme=dark" height="42"/></td>
+  </tr>
+  <tr>
+    <td><b>🌐 &nbsp;Web &amp; Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,fastapi,angular,wordpress,netlify&theme=dark" height="42"/></td>
+  </tr>
+  <tr>
+    <td><b>🗄️ &nbsp;Bases de datos</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mariadb,redis&theme=dark" height="42"/></td>
+  </tr>
+  <tr>
+    <td><b>☁️ &nbsp;Infra &amp; DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,nginx,apache,cloudflare,aws&theme=dark" height="42"/></td>
+  </tr>
+  <tr>
+    <td><b>🤖 &nbsp;IA, datos &amp; HW</b></td>
+    <td><img src="https://skillicons.dev/icons?i=pandas,numpy,sklearn,tensorflow,ros,arduino&theme=dark" height="42"/></td>
+  </tr>
+  <tr>
+    <td><b>🛠️ &nbsp;Herramientas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=dark" height="42"/></td>
+  </tr>
+</table>
+
+**También trabajo con**
+
+![n8n](https://img.shields.io/badge/n8n-0B1220?style=flat-square&logo=n8n&logoColor=EA4B71)
+![Ollama](https://img.shields.io/badge/Ollama-0B1220?style=flat-square&logo=ollama&logoColor=FFFFFF)
+![Tailscale](https://img.shields.io/badge/Tailscale-0B1220?style=flat-square&logo=tailscale&logoColor=FFFFFF)
+![Nextcloud](https://img.shields.io/badge/Nextcloud-0B1220?style=flat-square&logo=nextcloud&logoColor=0082C9)
+![Jupyter](https://img.shields.io/badge/Jupyter-0B1220?style=flat-square&logo=jupyter&logoColor=F37626)
+![Colab](https://img.shields.io/badge/Colab-0B1220?style=flat-square&logo=googlecolab&logoColor=F9A825)
+![Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-0B1220?style=flat-square&logo=nvidia&logoColor=76B900)
+![ESP32](https://img.shields.io/badge/ESP32-0B1220?style=flat-square&logo=espressif&logoColor=E7352C)
+![Certbot](https://img.shields.io/badge/Certbot%20%2F%20SSL-0B1220?style=flat-square&logo=letsencrypt&logoColor=35C8FF)
+
+<br/>
+
+---
+
+## 📊 `git log --stat`
 
 <div align="center">
-  <pre>
-    |\__/,|   (`\
-  _.|o o  |_   ) )
--(((---(((--------
-  </pre>
+
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DiegoWhite99&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=35C8FF&icon_color=1D5CFF&text_color=C9D1D9" alt="Estadísticas de GitHub"/>
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DiegoWhite99&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=35C8FF&text_color=C9D1D9" alt="Lenguajes más usados"/>
+
+<img height="170" src="https://streak-stats.demolab.com/?user=DiegoWhite99&hide_border=true&background=0D1117&ring=35C8FF&fire=1D5CFF&currStreakLabel=35C8FF&currStreakNum=FFFFFF&sideNums=C9D1D9&sideLabels=35C8FF&dates=5F7FA8&stroke=1D5CFF" alt="Racha de contribuciones"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DiegoWhite99&hide_border=true&area=true&bg_color=0D1117&color=35C8FF&line=1D5CFF&point=FFFFFF&title_color=35C8FF&custom_title=Actividad%20de%20contribuciones" width="96%" alt="Gráfica de actividad"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=DiegoWhite99&theme=discord&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="Trofeos"/>
+
 </div>
 
+<br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Bitcount+Single&size=40&duration=10000&pause=1000&color=3165CF&background=18181800&center=true&width=435&lines=2026)](https://git.io/typing-svg)
+---
+
+## 🚀 `ls proyectos/`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🏠 Home Lab
+**Laboratorio de infraestructura**
+
+Servidor propio donde pruebo lo que luego llevo a producción.
+
+- CasaOS sobre Ubuntu, servicios en **Docker**
+- **n8n** para automatización de flujos
+- **Ollama** para modelos de IA locales
+- **Mailcow** (correo) y **Nextcloud** (documentos)
+- Acceso remoto con **Tailscale** y **Cloudflare Tunnel**
+- Apache2, MariaDB, Certbot y backups con rclone
+
+`Linux` `Docker` `Networking` `Self-hosting`
+
+</td>
+    <td width="50%" valign="top">
+
+### 🧠 IA en el edge
+**Jetson Orin Nano 8 GB**
+
+App web con inferencia concurrente de LLMs en hardware local.
+
+- Backend con **FastAPI**
+- Cola de trabajos con **Redis / BullMQ**
+- Modelos servidos con **Ollama**
+- Exposición segura con **Cloudflare Tunnel** y **Tailscale**
+
+`Python` `FastAPI` `Redis` `LLMs` `Edge AI`
+
+</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🛰️ Robótica y SLAM
+**Exploración personal**
+
+Laboratorio de navegación y mapeo para robots móviles.
+
+- **ORB-SLAM3** sobre **ROS2 Humble** (WSL2)
+- **TinyML** en ESP32: TensorFlow Lite Micro, Edge Impulse, ESP-DL
+
+`ROS2` `C++` `Computer Vision` `TinyML`
+
+</td>
+    <td width="50%" valign="top">
+
+### 📊 APADB
+**ETL para el sector agropecuario**
+
+Pipelines de datos para asociaciones de productores de Boyacá.
+
+- Extracción, transformación y carga
+- Limpieza y análisis exploratorio
+- Automatización del proceso
+
+[`Ver notebook ↗`](https://colab.research.google.com/drive/1YmMVqwUCMd5Io9NIrRBbIvrLUIn_uLcv)
+
+`Python` `Pandas` `NumPy` `scikit-learn`
+
+</td>
+  </tr>
+</table>
+
+**Otros**
+
+| Proyecto | Descripción | Stack | Enlace |
+| :--- | :--- | :--- | :---: |
+| 🛍️ **Aida Julieth Alturas** | Sitio de marca y e-commerce con base de datos | `HTML` `CSS` `JS` | [Ver ↗](https://ajuliettealturas.com/) |
+| 👤 **Portafolio personal** | Mi sitio con proyectos y contacto | `Web` `Netlify` | [Ver ↗](https://diegowhite99.netlify.app/) |
+
+<br/>
+
+---
+
+## 🎓 `cat roadmap.yml`
+
+```yaml
+formacion:
+  - Ingeniería de Sistemas              # promoción 2026
+  - Tecnología en Desarrollo de Software
+
+estudiando_ahora:
+  - ruta: AI Software Engineer
+  - ruta: Fundamentos de Cloud y DevOps
+  - tema: PostgreSQL avanzado           # JOINs, GROUP BY, vistas, funciones
+  - tema: Python                        # POO, generadores, psycopg2 + pandas
+
+objetivo:
+  - Despliegue de aplicaciones
+  - Configuración de microservicios
+  - Alta disponibilidad
+  - Control eficiente de recursos
+```
+
+<br/>
+
+---
+
+## 📡 `ping diego`
+
+<div align="center">
+
+**¿Un sitio web, un servidor, un despliegue o automatización con IA?**
+Construyamos algo confiable y escalable.
+
+<br/>
+
+<a href="https://diegowhite99.netlify.app/"><img src="https://img.shields.io/badge/PORTAFOLIO-0B1220?style=for-the-badge&logo=googlechrome&logoColor=35C8FF&labelColor=0B1220"/></a>
+<a href="https://www.linkedin.com/in/diegowhite99/"><img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=35C8FF&labelColor=0B1220"/></a>
+<a href="mailto:diegofer.cas.99@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B1220?style=for-the-badge&logo=gmail&logoColor=35C8FF&labelColor=0B1220"/></a>
+
+<br/><br/>
+
+<img src="./assets/footer.svg" alt="Gracias por visitar" width="100%"/>
+
+</div>
