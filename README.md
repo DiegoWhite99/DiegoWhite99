@@ -1,7 +1,7 @@
 <!-- ════════════════════════ HEADER ════════════════════════ -->
 <div align="center">
 
-<img src="./assets/header.gif" alt="Diego Castelblanco — Ingeniero de Sistemas" width="100%"/>
+<img src="./assets/header.jpeg" alt="Diego Castelblanco — Ingeniero de Sistemas" width="100%"/>
 
 <br/><br/>
 
