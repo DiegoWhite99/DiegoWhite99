@@ -1,11 +1,7 @@
 <!-- ════════════════════════ HEADER ════════════════════════ -->
 <div align="center">
 
-<<<<<<< HEAD
-<img src="./assets/header.svg" alt="Diego Castelblanco — Ingeniero de Sistemas" width="100%"/>
-=======
 <img src="./assets/header.gif" alt="Diego Castelblanco — Ingeniero de Sistemas" width="100%"/>
->>>>>>> 1513743 (se realiza actulicacion de portafolio)
 
 <br/><br/>
 
@@ -33,10 +29,6 @@
 
 ---
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> 1513743 (se realiza actulicacion de portafolio)
 ## 🧭 `whoami`
 
 ```bash
@@ -113,7 +105,6 @@ diego@lab:~$ _
 ## 📊 `git log --stat`
 
 <div align="center">
-<<<<<<< HEAD
 
 <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DiegoWhite99&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=35C8FF&icon_color=1D5CFF&text_color=C9D1D9" alt="Estadísticas de GitHub"/>
 <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DiegoWhite99&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=35C8FF&text_color=C9D1D9" alt="Lenguajes más usados"/>
@@ -125,23 +116,6 @@ diego@lab:~$ _
 <img src="https://github-profile-trophy.vercel.app/?username=DiegoWhite99&theme=discord&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="Trofeos"/>
 
 </div>
-=======
->>>>>>> b1a85fc (se boora el worflows)
-
-=======
-
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DiegoWhite99&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=35C8FF&icon_color=1D5CFF&text_color=C9D1D9" alt="Estadísticas de GitHub"/>
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DiegoWhite99&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=35C8FF&text_color=C9D1D9" alt="Lenguajes más usados"/>
-
-<img height="170" src="https://streak-stats.demolab.com/?user=DiegoWhite99&hide_border=true&background=0D1117&ring=35C8FF&fire=1D5CFF&currStreakLabel=35C8FF&currStreakNum=FFFFFF&sideNums=C9D1D9&sideLabels=35C8FF&dates=5F7FA8&stroke=1D5CFF" alt="Racha de contribuciones"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DiegoWhite99&hide_border=true&area=true&bg_color=0D1117&color=35C8FF&line=1D5CFF&point=FFFFFF&title_color=35C8FF&custom_title=Actividad%20de%20contribuciones" width="96%" alt="Gráfica de actividad"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=DiegoWhite99&theme=discord&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="Trofeos"/>
-
-</div>
-
->>>>>>> 1513743 (se realiza actulicacion de portafolio)
 <br/>
 
 ---
@@ -266,10 +240,6 @@ Construyamos algo confiable y escalable.
 
 <br/><br/>
 
-<<<<<<< HEAD
-<img src="./assets/footer.svg" alt="Gracias por visitar" width="100%"/>
-=======
 <img src="./assets/footer.jpeg" alt="Gracias por visitar" width="100%"/>
->>>>>>> 1513743 (se realiza actulicacion de portafolio)
 
 </div>
